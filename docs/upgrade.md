@@ -1,8 +1,11 @@
 # eCaptureQ 新版使用与升级说明
 
 eCaptureQ 沿用原产品名称和 `gojue/ecaptureQ` 仓库，采用全新的 Go + Wails
-实现。当前准备的版本为 **v1.2.0（待发布）**；可下载状态以 Releases 页面为准。本说明描述新实现的使用
-边界，不承诺旧 Tauri 客户端的功能或配置兼容。
+实现。可下载版本见 [Releases](https://github.com/gojue/ecaptureQ/releases)。
+
+## 从 v1.2.0 升级到 v1.2.1
+
+更新 eCaptureQ 桌面应用或 Web 程序即可。现有采集器、数据源配置和启动参数可继续使用。
 
 ## 从 v1.1.0 升级到 v1.2.0
 

@@ -2,16 +2,13 @@ Download **eCaptureQ** to open the application directly. Choose **eCaptureQ Web*
 only when you want to host the interface and use it through a browser.
 Neither package includes or launches the eCapture collector.
 
-## What's new in v1.2.0
+## What's new in v1.2.1
 
-- Live sources now use the official Protobuf v2 protocol. When upgrading from
-  v1.1.0, start the eCapture v2.12.0 collector with `--stream-listen` and
-  connect eCaptureQ to its WebSocket URL.
-- KEYLOG and PCAPNG streams can now be exported in their native formats.
-
-Packages now omit documentation and configuration examples. macOS desktop ZIP
-contains only the app; DMG also includes the Applications shortcut. Other packages
-retain the executable, licenses and build metadata, plus Linux desktop integration.
+- The Live toolbar now has a **Clear records** action. Confirming it clears all
+  records from every source in the current instance, including those hidden by
+  filters. Sources keep receiving data, and runtime logs and native files are retained.
+- Fixed an issue that displayed SDK TEXT messages as RAW when their headers
+  included `pid` and `pname`. Older headers remain supported.
 
 See the [changelog](https://github.com/gojue/ecaptureQ/blob/main/CHANGELOG.md) and
 [upgrade guide](https://github.com/gojue/ecaptureQ/blob/main/docs/upgrade.md) for details.
